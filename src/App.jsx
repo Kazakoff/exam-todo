@@ -9,7 +9,9 @@ import About from './pages/About';
 import NotFound from './pages/NotFound';
 
 const theme = createTheme({
+  defaultColorScheme: 'light',
   colorSchemes: {
+    light: true,
     dark: true,
   }
 });
